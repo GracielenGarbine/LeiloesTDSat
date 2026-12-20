@@ -6,3 +6,6 @@ Sistema informatizado em desenvolvimento para apoiar as rotinas de uma casa de l
 - Java
 - MySQL (ou o SGBD utilizado na importação)
 - Git / Git Bash / GitHub
+
+## Observação
+Projeto sincronizado com o script uc11.sql.
